@@ -1,0 +1,18 @@
+# Caddyfile template for self-hosted AI stack on GCP VM
+# Port mapping: host:8088 → container:80
+#
+# CRITICAL rules:
+# - Always prefix with http:// to prevent HTTPS redirect loops
+# - Use :80 as site address (container port), not :8088 (host port)
+# - handle blocks must be multi-line (inline syntax is invalid)
+
+:80 {
+    # ── Your Service ──────────────────────────────────────────
+    handle /api/* {
+        reverse_proxy your-backend:8000
+    }
+
+    handle /* {
+        reverse_proxy your-frontend:3000
+    }
+}

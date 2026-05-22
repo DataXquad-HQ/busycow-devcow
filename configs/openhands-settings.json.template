@@ -1,0 +1,8 @@
+{
+  "agent_settings": {
+    "llm": {
+      "model": "anthropic/claude-sonnet-4-5-20250929",
+      "api_key": "YOUR_ANTHROPIC_API_KEY"
+    }
+  }
+}

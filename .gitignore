@@ -1,0 +1,11 @@
+.env
+*.pyc
+__pycache__/
+skills/.bundled_manifest
+skills/.curator_state
+skills/.usage.json
+skills/.usage.json.lock
+skills/**/__pycache__/
+skills/**/*.pyc
+.DS_Store
+dev-output/
